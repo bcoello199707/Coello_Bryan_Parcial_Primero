@@ -1,0 +1,12 @@
+Justificacion
+
+se creo en AddEditFragment un metodo llamado validateFields()
+en el que realizamos la validacion de nombre verificando que tenga texto
+en correo electronico validamos que se cumpla el formato de correo electronico
+realizamos la validacion y normalizacion del telefono
+validamos que el zip solo tenga 5 caracteres
+
+al eliminar nos sale un snakbar que nos pregunta si deseamos deshacer el cambio 
+esta se toma de un metodo en DEtailFragment
+en el que guarda los datos a eliminar en una variable deleteContact
+en la cual si se da click en deshacer se toma sus valores para restablecer el contacto 

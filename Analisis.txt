@@ -1,0 +1,27 @@
+Analisis
+
+Al guardar un contacto el aplicativo primero valida los datos que esten correctos
+una vez pasadas todas las validaciones que estan en nuetro metodo validateFields() ne la clase AddEditFragment
+Guarda los valores optenidos en cada uno de textInput
+nameTextInputLayout
+phoneTextInputLayout;
+emailTextInputLayout;
+streetTextInputLayout;
+cityTextInputLayout;
+stateTextInputLayout
+zipTextInputLayout
+
+usando el metodo saveContat()
+en las variables designadas en nuestra clase DatabaseDescription
+String COLUMN_NAME = "name";
+String COLUMN_PHONE = "phone";
+String COLUMN_EMAIL = "email";
+String COLUMN_STREET = "street";
+String COLUMN_CITY = "city";
+String COLUMN_STATE = "state";
+String COLUMN_ZIP = "zip";
+
+guarda en la tabla contactos 
+
+la navegacion dentro de la app empiesa en nuestro activity_main
+donde tenemos un layout llamado fragment_contacts en el que hay un boton que al darle click lansa el evento para que se despliegue una ventana fragment_add_edit donde ingresamos los datos de nuestro contacto y cuando los datos cumplen los requisitos se guardan y pasamos de nuevo a nuestro layout ativity_mian que ya debe mostrar el contacto guardado, al darle click al contacto este pasa a nuestro layout fragment_datail en el que se muestra el contacto y su informacion el el cual podremos editarlo y eliminarlos usando botones que se activan al ingresar al layout.
